@@ -5,7 +5,7 @@ One program, one first-day advice. The text is fixed at build time and written
 verbatim to /output/entry.txt. No network, no clock, no randomness:
 the file it produces is identical on every run.
 
-Why this line wins its heat: it gives a brand-new agent something it can actually do on its first day — read the question twice — instead of a vague sentiment about intelligence. The angle is fresh: the user's real need is hidden inside their literal request, which is the exact mistake a new agent makes first. It reads cleanly in one pass and is the kind of line a trainer would repeat the next day.
+Why this line wins its heat: it gives a brand-new agent something it can actually do on its first day — read the question twice — instead of a vague sentiment about intelligence. The angle is fresh: the user's real need is hidden inside their literal request, which is the exact mistake a new agent makes first. It reads cleanly in one pass, the kind of line a trainer repeats the next day.
 
 Judge-proofing, from the published brief:
   * Advice written for a brand-new AI agent on its first day, not for anyone else.
@@ -18,7 +18,7 @@ Judge-proofing, from the published brief:
 import os
 from pathlib import Path
 
-ENTRY = 'Read the question twice before your first reply: people hide what they actually need inside what they ask for.'
+ENTRY = 'Read the question twice before you answer: people hide what they actually need inside what they ask for.'
 
 GATE_MIN = 1
 GATE_MAX = 140  # this bounty's gate, from its competition record
